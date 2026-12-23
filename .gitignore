@@ -1,0 +1,23 @@
+# Hasil render dan berkas besar
+*.mp4
+*.mov
+*.wav
+*.mp3
+output/
+render/
+exports/
+
+# Rahasia dan akun
+.env
+.env.*
+*.key
+*.pem
+credentials*
+*secret*
+
+# Sistem dan editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
