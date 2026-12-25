@@ -60,3 +60,11 @@ Tanpa persetujuan tertulis agent hanya boleh menyiapkan draf lokal.
 
 Tempel isi `SKILL.md` ke agent lalu sebut genre target penonton dan jumlah episode.
 Agent harus mengembalikan premis lembar tokoh dan episode pertama untuk disetujui sebelum produksi gambar.
+
+## Pendukung animasi visual dan produksi video 3D
+
+Repo ini sekarang punya `panduan/pendukung-animasi-visual-3d.md`.
+Panduan itu adaptasi metode anime.js dan react-spring dan PixiJS dan p5.js dan D3 untuk panel komik hidup dan ketegangan adegan.
+Panduan membantu agent memilih library untuk gerakan halus dan partikel dan simulasi dan visual data dan lapisan kedalaman pseudo 3D.
+Kode repo asing tidak dijalankan dan tidak disalin.
+Lisensi tiap library wajib dicek ulang sebelum dipakai.

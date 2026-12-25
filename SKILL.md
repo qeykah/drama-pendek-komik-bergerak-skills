@@ -62,3 +62,13 @@ Agent menjawab dengan urutan berikut.
 - Memakai musik tanpa lisensi jelas.
 - Mempublikasikan atau membayar layanan tanpa persetujuan.
 - Menyembunyikan label AI bila platform mewajibkannya.
+
+## Pendukung animasi visual dan produksi video 3D
+
+Baca `panduan/pendukung-animasi-visual-3d.md` bila tugas butuh gerakan halus atau partikel atau lapisan kedalaman pseudo 3D atau simulasi atau visual data.
+Fokus repo ini adalah panel komik hidup dan ketegangan adegan.
+Urutan pilihan awalnya adalah anime.js lalu PixiJS lalu p5.js.
+Kelima library pendukungnya adalah anime.js dan react-spring dan PixiJS dan p5.js dan D3.
+Library itu bukan mesin model 3D sejati dan agent wajib jujur soal batas pseudo 3D.
+Jangan menjalankan atau menyalin kode repo asing dan cek lisensi sebelum memakai library.
+Dialog wajib terbaca cukup lama. Efek guncang dan kedip dipakai hemat agar tidak mengganggu penonton.
